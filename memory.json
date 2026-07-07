@@ -15,7 +15,20 @@
     "excel": "excel.exe",
     "powerpoint": "powerpnt.exe"
   },
-  "routines": {},
+  "routines": {
+    "focus": [
+      {
+        "action": "mute",
+        "args": {}
+      },
+      {
+        "action": "open_app",
+        "args": {
+          "app": "vs code"
+        }
+      }
+    ]
+  },
   "history": [
     {
       "ts": "2026-05-01T08:21:56Z",
@@ -382,8 +395,470 @@
       "text": "play in these songs on youtube",
       "intent": "open_app",
       "success": true
+    },
+    {
+      "ts": "2026-05-01T17:27:21Z",
+      "text": "who is it unless",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T17:33:09Z",
+      "text": "google search for my polling",
+      "intent": "web_search",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T17:34:10Z",
+      "text": "which more about it easy",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T17:34:10Z",
+      "text": "which more about it easy",
+      "intent": "help",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T17:43:23Z",
+      "text": "search by two hundred dollars on your go",
+      "intent": "web_search",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T17:43:38Z",
+      "text": "play songs on here too",
+      "intent": "play_media",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T17:44:46Z",
+      "text": "the is a lot less",
+      "intent": "unknown",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T17:45:17Z",
+      "text": "oh is you learn most",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T17:54:23Z",
+      "text": "lay by turned to the real on your go",
+      "intent": "unknown",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:11:52Z",
+      "text": "Play songs on YouTube.",
+      "intent": "youtube_search",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:12:13Z",
+      "text": "Open it's own.",
+      "intent": "open_last_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:12:28Z",
+      "text": "Open Brave.",
+      "intent": "open_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:13:22Z",
+      "text": "think",
+      "intent": "unknown",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:13:59Z",
+      "text": "Screen shot.",
+      "intent": "screenshot",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:14:33Z",
+      "text": "Who is Elon Musk?",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:15:03Z",
+      "text": "love being with you",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:15:19Z",
+      "text": "Play Python tutorials on YouTube.",
+      "intent": "youtube_search",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:15:38Z",
+      "text": "What?",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:16:09Z",
+      "text": "Volume down.",
+      "intent": "volume_down",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:16:29Z",
+      "text": "right next end wasn't.",
+      "intent": "get_time",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:16:49Z",
+      "text": "Reduce brightness",
+      "intent": "volume_down",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:20:36Z",
+      "text": "Send WhatsApp message",
+      "intent": "send_whatsapp_message",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:21:58Z",
+      "text": "I devouredubs. If they go down, I got specialists meeting this list.",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:22:12Z",
+      "text": "Activate study mode.",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:43:09Z",
+      "text": "Well, I'll Sugar",
+      "intent": "unknown",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:43:30Z",
+      "text": "activate study mode.",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:45:42Z",
+      "text": "Activate study mode.",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T18:52:48Z",
+      "text": "activate study mode",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:02:35Z",
+      "text": "Activate study mode.",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:06:05Z",
+      "text": "Active Vision find Hulk",
+      "intent": "unknown",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:07:20Z",
+      "text": "Activate study mode.",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:07:59Z",
+      "text": "pay from the",
+      "intent": "open_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:07:59Z",
+      "text": "pay from the",
+      "intent": "web_search",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:08:58Z",
+      "text": "Who is Elon Musk?",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:09:29Z",
+      "text": "Who is still drops?",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:09:55Z",
+      "text": "Who is Steve Jobs?",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:10:51Z",
+      "text": "Activate study mode.",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:13:39Z",
+      "text": "Who is Radhan",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:14:14Z",
+      "text": "cksack. Who is kreten?",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:14:37Z",
+      "text": "activate study mode",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-01T19:15:28Z",
+      "text": "I want to code",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T04:41:46Z",
+      "text": "Open a good group.",
+      "intent": "open_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T04:42:06Z",
+      "text": "Open YouTube.",
+      "intent": "open_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T04:42:22Z",
+      "text": "Open Brave and search for YouTube.",
+      "intent": "open_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T04:42:22Z",
+      "text": "Open Brave and search for YouTube.",
+      "intent": "web_search",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T04:43:44Z",
+      "text": "Active Edge target log.",
+      "intent": "unknown",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T04:44:05Z",
+      "text": "Open Wave and search for a GitHub.",
+      "intent": "open_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T04:44:05Z",
+      "text": "Open Wave and search for a GitHub.",
+      "intent": "web_search",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T04:44:49Z",
+      "text": "Please. One. One. One. ahead.ye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye. Aye.",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T04:57:52Z",
+      "text": "Yes. So. At town at Discovery",
+      "intent": "unknown",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T05:30:22Z",
+      "text": "[SOUND]",
+      "intent": "unknown",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T05:31:01Z",
+      "text": "Open your tools.",
+      "intent": "open_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T05:31:22Z",
+      "text": "Play baby song on YouTube.",
+      "intent": "youtube_search",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T05:32:13Z",
+      "text": "activate study mode.",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T05:33:04Z",
+      "text": "activate study mode.",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T05:35:29Z",
+      "text": "Longs only are good.",
+      "intent": "chat_response",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T05:36:08Z",
+      "text": "Who is written data?",
+      "intent": "unknown",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T05:37:09Z",
+      "text": "How to set up GitHub account.",
+      "intent": "help",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T05:37:09Z",
+      "text": "How to set up GitHub account.",
+      "intent": "open_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T05:41:42Z",
+      "text": "Close vs volume.",
+      "intent": "close_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T05:42:03Z",
+      "text": "Close the S code.",
+      "intent": "close_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T05:42:55Z",
+      "text": "noise, bs code.",
+      "intent": "unknown",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:27:06Z",
+      "text": "Oh, easy lock, mask.",
+      "intent": "lock",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:27:28Z",
+      "text": "Who is Elon Musk?",
+      "intent": "web_search",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:28:40Z",
+      "text": "Create a new folder named \"slope in projects\".",
+      "intent": "web_search",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:41:33Z",
+      "text": "create a new folder named flow-context-stop.",
+      "intent": "create_folder",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:42:15Z",
+      "text": "Activate study mode.",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:42:54Z",
+      "text": "Activate study mode.",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:43:46Z",
+      "text": "activate study mode.",
+      "intent": "activate_mode",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:44:37Z",
+      "text": "Load the VS code.",
+      "intent": "web_search",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:46:05Z",
+      "text": "Who is Elon last?",
+      "intent": "ask_llm",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:46:23Z",
+      "text": "Lock.",
+      "intent": "lock",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:46:45Z",
+      "text": "Open Rails.",
+      "intent": "open_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:47:02Z",
+      "text": "open, brave.",
+      "intent": "open_app",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:47:49Z",
+      "text": "Close.",
+      "intent": "unknown",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:48:54Z",
+      "text": "Who is Adani?",
+      "intent": "ask_llm",
+      "success": true
+    },
+    {
+      "ts": "2026-05-02T16:57:23Z",
+      "text": "Thank you very much.",
+      "intent": "web_search",
+      "success": true
     }
   ],
-  "last_action": "open_app",
-  "last_app_opened": "chrome"
+  "last_action": "web_search",
+  "last_app_opened": "brave"
 }
